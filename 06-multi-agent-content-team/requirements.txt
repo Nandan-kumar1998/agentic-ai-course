@@ -1,0 +1,3 @@
+anthropic
+crewai
+python-dotenv

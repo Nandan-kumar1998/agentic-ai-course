@@ -1,0 +1,7 @@
+anthropic
+langgraph
+langchain
+langchain-anthropic
+chromadb
+python-dotenv
+pypdf

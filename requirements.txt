@@ -1,0 +1,5 @@
+# Shared base dependencies across the course.
+# Each project also has its own requirements.txt for project-specific packages.
+
+anthropic
+python-dotenv
